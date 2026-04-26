@@ -1,0 +1,25 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: var(--font-montserrat);
+  --font-serif: var(--font-playfair);
+}
+
+:root {
+  --color-gold: #FFD700;
+  --color-gold-bright: #FFF700;
+  --color-military-green: #2F5233;
+  --color-secondary-hover: #704F26;
+  --color-parchment: #E8DEC1;
+  --color-dark-gold: #704F26;
+  --color-hotmart-green: #07BA19;
+}
+
+@keyframes shine {
+  0% { transform: translateX(-100%) skewX(-15deg); }
+  35%, 100% { transform: translateX(250%) skewX(-15deg); }
+}
+
+.animate-shine {
+  animation: shine 3s infinite;
+}
